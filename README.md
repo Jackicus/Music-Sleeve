@@ -52,7 +52,7 @@ The full list is in the [user guide](docs/user-guide.md#known-limitations).
 ### Arch Linux and derivatives
 
 Download `music-sleeve-…-any.pkg.tar.zst` from the
-[latest release](https://github.com/Jackicus/GNOME-Music-Sleeve/releases/latest), then:
+[latest release](https://github.com/Jackicus/Music-Sleeve/releases/latest), then:
 
 ```bash
 sudo pacman -U ~/Downloads/music-sleeve-*-any.pkg.tar.zst
@@ -62,7 +62,7 @@ Google Chrome is in the AUR as `google-chrome`. To uninstall: `sudo pacman -R mu
 
 ### Other distributions
 
-Build the [latest release](https://github.com/Jackicus/GNOME-Music-Sleeve/releases/latest)'s
+Build the [latest release](https://github.com/Jackicus/Music-Sleeve/releases/latest)'s
 `music-sleeve-….tar.xz` with Meson. Install the build dependencies first:
 
 ```bash
