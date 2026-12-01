@@ -1,15 +1,15 @@
 # TODO
 
 What is left to do, as of 2026-11-13 and v1.3.1; the smaller fixes are in the
-[open issues](https://github.com/Jackicus/Music-Sleeve/issues). What each release brought
-is in its [GitHub release](https://github.com/Jackicus/Music-Sleeve/releases) and in git; how
+[open issues](https://github.com/Jackicus/MusicSleeve/issues). What each release brought
+is in its [GitHub release](https://github.com/Jackicus/MusicSleeve/releases) and in git; how
 a release is made is in `docs/release.md`, and why the app is built the way it is in
 `docs/decisions.md`.
 
 ## Open
 
 - [ ] Publish to the AUR when the maintainer wants it
-      ([#206](https://github.com/Jackicus/Music-Sleeve/issues/206)): `build-aux/aur/` is
+      ([#206](https://github.com/Jackicus/MusicSleeve/issues/206)): `build-aux/aur/` is
       ready (set the `# Maintainer:` contact, `updpkgsums && makepkg --printsrcinfo > .SRCINFO`,
       `makepkg -si` to try it, then push to aur.archlinux.org with the maintainer's account;
       README's install section changes then).
@@ -21,13 +21,13 @@ a release is made is in `docs/release.md`, and why the app is built the way it i
       playback, MPRIS with something playing, notifications and Discord's presence need a
       sign-in in its own profile, which has not been done; nor has a Flatpak Discord.
 - [ ] The second parity audit's findings (2026-11-13, summary in
-      [#637](https://github.com/Jackicus/Music-Sleeve/issues/637)): the
-      [After v1.2.0](https://github.com/Jackicus/Music-Sleeve/milestone/8) milestone,
+      [#637](https://github.com/Jackicus/MusicSleeve/issues/637)): the
+      [After v1.2.0](https://github.com/Jackicus/MusicSleeve/milestone/8) milestone,
       several of them waiting for a decision (`needs-decision`).
-- [ ] [#590](https://github.com/Jackicus/Music-Sleeve/issues/590): resizing the window
+- [ ] [#590](https://github.com/Jackicus/MusicSleeve/issues/590): resizing the window
       stutters as the pages rearrange (the Songs table's own breakpoints are
-      [#662](https://github.com/Jackicus/Music-Sleeve/issues/662)).
-- [ ] [#580](https://github.com/Jackicus/Music-Sleeve/issues/580): the widget tests
+      [#662](https://github.com/Jackicus/MusicSleeve/issues/662)).
+- [ ] [#580](https://github.com/Jackicus/MusicSleeve/issues/580): the widget tests
       crashed once on CI (a callback on an object already freed), and passed when run again.
       Not reproduced locally in about 50 runs of the whole suite (Wayland and X11, cairo);
       the suite now runs under `-X faulthandler`, so the next crash names its test.

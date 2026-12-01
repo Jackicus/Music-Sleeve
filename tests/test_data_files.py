@@ -99,7 +99,7 @@ class DevelopmentNameTest(unittest.TestCase):
 class MetainfoTest(unittest.TestCase):
     def test_the_help_link_is_the_user_guide(self):
         text = METAINFO.read_text(encoding='utf-8')
-        self.assertIn('<url type="help">https://github.com/Jackicus/Music-Sleeve/blob/main/'
+        self.assertIn('<url type="help">https://github.com/Jackicus/MusicSleeve/blob/main/'
                       'docs/user-guide.md</url>', text)
         self.assertTrue((ROOT / 'docs' / 'user-guide.md').is_file())
 

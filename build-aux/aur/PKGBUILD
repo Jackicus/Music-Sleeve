@@ -15,7 +15,7 @@ pkgver=1.3.1
 pkgrel=1
 pkgdesc='Native GNOME client for Apple Music, played through Google Chrome'
 arch=('any')
-url='https://github.com/Jackicus/Music-Sleeve'
+url='https://github.com/Jackicus/MusicSleeve'
 license=('GPL-2.0-or-later')
 depends=(
   'gdk-pixbuf2'
